@@ -1,0 +1,28 @@
+img{
+    border-radius: 30px;
+    height: 200px;
+}
+.TPOO{
+    background-color: azure;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 12px;
+    width: max-content;
+    /* АЗГОРРРРРРРРРР! */
+}
+
+.TPOT{
+    background-color: black;
+    border-radius: 30px;
+    padding: 20px;
+    margin: 30px;
+    width: min-content;
+}
+.TPO3 {
+    background-color: forestgreen;
+    border-radius: 30px;
+    padding: 30px;
+    margin: 20px;
+    width: max-content;
+}
+
